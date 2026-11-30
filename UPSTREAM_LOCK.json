@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-23T12:33:27.026377+00:00",
+  "generated_at": "2026-11-30T13:35:22.245801+00:00",
   "sources": [
     {
       "id": "tastemaker",
@@ -45,7 +45,7 @@
       "id": "emil-kowalski",
       "repo": "emilkowalski/skills",
       "requested_ref": "main",
-      "resolved_commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "resolved_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "license": "MIT",
       "mappings": [
         {
@@ -62,7 +62,7 @@
       "id": "meng-to",
       "repo": "MengTo/Skills",
       "requested_ref": "main",
-      "resolved_commit": "409b4d04c98559bbd9d3344260e3a0878df30d43",
+      "resolved_commit": "93b6c196a1c0511128a82be7d23ed25f0e7a1d6b",
       "license": "MIT",
       "mappings": [
         {
